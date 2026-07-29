@@ -17,7 +17,7 @@ database_id = "cb96d33e-b304-4541-8f9b-ba367716c13c"      # 这是 D1 数据库 
 # 设置域名
 # 注意：这里的 VITE_EMAIL_DOMAIN 将由 GitHub Action 动态替换
 [vars]
-VITE_EMAIL_DOMAIN = "0email.shop"   # 这是邮箱域名的占位符
+VITE_EMAIL_DOMAIN = "${VITE_EMAIL_DOMAIN}"   # 这是邮箱域名的占位符
 
 # 配置邮件处理
 [triggers]
